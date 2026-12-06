@@ -81,7 +81,7 @@
     "eslint-plugin-ember": "^13.1.4",
     "eslint-plugin-n": "^17.17.0",
     "eslint-plugin-qunit": "^8.1.2",
-    "glob": "^7.2.3",
+    "glob": "^14.0.6",
     "globals": "^15.15.0",
     "http-proxy": "^1.18.1",
     "invert-color": "^2.0.0",
